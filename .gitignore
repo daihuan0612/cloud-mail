@@ -40,3 +40,4 @@ _*.txt
 _*.diff
 _*.py
 AGENTS.md
+_*.local.toml
